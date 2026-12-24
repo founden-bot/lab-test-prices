@@ -1,8 +1,8 @@
-# What laboratories charge for a test: 384 printed prices of 105 labs
+# What laboratories charge for a test: 535 printed prices of 151 labs
 
-Most laboratories quote on request. Some print their prices, each on its own page and in its own words. This dataset puts them side by side: tests of food, supplements, cosmetics, toys, medical devices, drug candidates, water, soil and buildings.
+Most laboratories quote on request. Some print their prices, each on its own page and in its own words. This dataset puts them side by side: tests of food, supplements, cosmetics, toys, medical devices, drug candidates, metals and other materials, water, soil and buildings.
 
-**Prices read: 2026-12-24** · 384 prices · 105 laboratories · 14 countries
+**Prices read: 2026-12-24** · 535 prices · 151 laboratories · 15 countries
 
 | File | What it holds |
 |---|---|
@@ -52,6 +52,21 @@ The middle price is bold, with the range behind it. Where fewer than five labs p
 | [Asbestos test](https://labweave.co/labs/testing/asbestos) | 6 | $48 | €49.34 to €145 | £30 to £49.95 |
 | [Mold test](https://labweave.co/labs/testing/mold) | 5 | $42 | €50 |  |
 | [Wastewater test](https://labweave.co/labs/testing/wastewater) | 12 | **$25** ($16.79 to $48) | €18.50 | £4.50 |
+| [Tensile test](https://labweave.co/labs/testing/tensile-test) | 13 | **$103.72** ($50 to $500) | **€93** (€35 to €210) |  |
+| [Compression and bending test](https://labweave.co/labs/testing/compression-flexural) | 6 | $50 to $187 | €30.30 to €210 |  |
+| [Hardness test](https://labweave.co/labs/testing/hardness-test) | 11 | **$80** ($20 to $250) | **€42.50** (€15.30 to €135) |  |
+| [Impact test (Charpy or Izod)](https://labweave.co/labs/testing/impact-test) | 11 | $150 to $175 | **€60.60** (€30 to €150) |  |
+| [Metallography](https://labweave.co/labs/testing/metallography) | 6 | $45 to $100 | €55 to €93.40 |  |
+| [Salt spray test](https://labweave.co/labs/testing/corrosion-test) | 3 | $30 | €105 to €125 |  |
+| [Electron microscope pictures with elements (SEM-EDS)](https://labweave.co/labs/testing/sem-eds) | 4 | $80 to $500 | €330 |  |
+| [X-ray diffraction (XRD)](https://labweave.co/labs/testing/xrd-analysis) | 10 | **$150** ($50 to $400) | €64.40 |  |
+| [Thermal analysis (DSC or TGA)](https://labweave.co/labs/testing/dsc-tga) | 11 | **$282.50** ($100 to $500) | €125 to €267 |  |
+| [FTIR identification](https://labweave.co/labs/testing/ftir-identification) | 12 | **$237.50** ($30 to $500) | €170 to €330 | £25 |
+| [Elemental analysis (CHN)](https://labweave.co/labs/testing/elemental-chn) | 10 | **$43** ($36.34 to $103) | €21 to €175 |  |
+| [Elements in a metal or material (ICP, OES or XRF)](https://labweave.co/labs/testing/icp-metals-material) | 11 | **$128.82** ($45 to $250) | €121 to €270 | £20 |
+| [Surface area and pores (BET)](https://labweave.co/labs/testing/bet-surface-area) | 8 | **$335** ($135 to $476.13) | €40 to €119 |  |
+| [Particle size test](https://labweave.co/labs/testing/particle-size) | 9 | **$188** ($108 to $500) | €20 |  |
+| [Molecular weight of a plastic (GPC)](https://labweave.co/labs/testing/gpc-molecular-weight) | 6 | $140 to $400 | €669 |  |
 
 ## How it was made
 

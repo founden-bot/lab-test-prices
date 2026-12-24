@@ -37,3 +37,18 @@ Drug candidates,PK study in mice or rats,2,1,257,,257,0,,,,0,,,,https://labweave
 "Water, soil and buildings",Asbestos test,6,1,48,,48,3,49.34,,145,2,30,,49.95,https://labweave.co/labs/testing/asbestos
 "Water, soil and buildings",Mold test,5,1,42,,42,1,50,,50,0,,,,https://labweave.co/labs/testing/mold
 "Water, soil and buildings",Wastewater test,12,9,16.79,25,48,1,18.5,,18.5,1,4.5,,4.5,https://labweave.co/labs/testing/wastewater
+"Metals, plastics and other materials",Tensile test,13,8,50,103.72,500,5,35,93,210,0,,,,https://labweave.co/labs/testing/tensile-test
+"Metals, plastics and other materials",Compression and bending test,6,3,50,,187,3,30.3,,210,0,,,,https://labweave.co/labs/testing/compression-flexural
+"Metals, plastics and other materials",Hardness test,11,5,20,80,250,6,15.3,42.5,135,0,,,,https://labweave.co/labs/testing/hardness-test
+"Metals, plastics and other materials",Impact test (Charpy or Izod),11,2,150,,175,5,30,60.6,150,0,,,,https://labweave.co/labs/testing/impact-test
+"Metals, plastics and other materials",Metallography,6,3,45,,100,3,55,,93.4,0,,,,https://labweave.co/labs/testing/metallography
+"Metals, plastics and other materials",Salt spray test,3,1,30,,30,2,105,,125,0,,,,https://labweave.co/labs/testing/corrosion-test
+"Metals, plastics and other materials",Electron microscope pictures with elements (SEM-EDS),4,3,80,,500,1,330,,330,0,,,,https://labweave.co/labs/testing/sem-eds
+"Metals, plastics and other materials",X-ray diffraction (XRD),10,9,50,150,400,1,64.4,,64.4,0,,,,https://labweave.co/labs/testing/xrd-analysis
+"Metals, plastics and other materials",Thermal analysis (DSC or TGA),11,8,100,282.5,500,2,125,,267,0,,,,https://labweave.co/labs/testing/dsc-tga
+"Metals, plastics and other materials",FTIR identification,12,8,30,237.5,500,2,170,,330,1,25,,25,https://labweave.co/labs/testing/ftir-identification
+"Metals, plastics and other materials",Elemental analysis (CHN),10,5,36.34,43,103,4,21,,175,0,,,,https://labweave.co/labs/testing/elemental-chn
+"Metals, plastics and other materials","Elements in a metal or material (ICP, OES or XRF)",11,7,45,128.82,250,3,121,,270,1,20,,20,https://labweave.co/labs/testing/icp-metals-material
+"Metals, plastics and other materials",Surface area and pores (BET),8,5,135,335,476.13,2,40,,119,0,,,,https://labweave.co/labs/testing/bet-surface-area
+"Metals, plastics and other materials",Particle size test,9,8,108,188,500,1,20,,20,0,,,,https://labweave.co/labs/testing/particle-size
+"Metals, plastics and other materials",Molecular weight of a plastic (GPC),6,3,140,,400,1,669,,669,0,,,,https://labweave.co/labs/testing/gpc-molecular-weight
