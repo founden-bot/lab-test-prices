@@ -1,0 +1,107 @@
+fcc_test_firm,lab,city,state,country,accredited_by,accredited_until,tests_its_own_products,read
+US1434,ADTRAN,Huntsville,AL,US,A2LA,2027-12-16,yes,2026-12-24
+US2901,Compliance Testing,Mesa,AZ,US,ANAB,2028-06-04,no,2026-12-24
+US2458,H.B. Compliance Solutions,Tempe,AZ,US,ANAB,2027-05-25,no,2026-12-24
+US1143,Extron,Anaheim,CA,US,A2LA,2027-05-27,yes,2026-12-24
+US3165,Nemko USA,Carlsbad,CA,US,ANAB,2027-12-30,no,2026-12-24
+US5311,Apple,Cupertino,CA,US,NVLAP,2027-05-13,yes,2026-12-24
+US1031,Element,Fremont,CA,US,A2LA,2027-08-15,no,2026-12-24
+US1287,UL,Fremont,CA,US,A2LA,2028-10-31,no,2026-12-24
+US1293,Element,Irvine,CA,US,A2LA,2027-05-28,no,2026-12-24
+US5074,Compatible Electronics,Lake Forest,CA,US,NVLAP,2027-06-30,no,2026-12-24
+US1048,Intertek,Lake Forest,CA,US,A2LA,2027-08-31,no,2026-12-24
+US1024,CKC Laboratories,Mariposa,CA,US,A2LA,2027-01-24,no,2026-12-24
+US1044,Intertek,Menlo Park,CA,US,A2LA,2028-09-30,no,2026-12-24
+US1096,CETECOM,Milpitas,CA,US,A2LA,2027-12-24,no,2026-12-24
+US1202,HCT America,Milpitas,CA,US,A2LA,2027-07-31,no,2026-12-24
+US1250,Sporton International,Milpitas,CA,US,A2LA,2028-09-30,no,2026-12-24
+US5352,Electro Magnetic Test,Mountain View,CA,US,NVLAP,2027-03-31,no,2026-12-24
+US1084,MiCOM Labs,Pleasanton,CA,US,A2LA,2027-11-30,no,2026-12-24
+US1131,TÜV Rheinland,Pleasanton,CA,US,A2LA,2027-02-24,no,2026-12-24
+US1038,HP,Roseville,CA,US,A2LA,2027-09-11,yes,2026-12-24
+US1238,Vista Laboratories,San Clemente,CA,US,A2LA,2028-07-31,no,2026-12-24
+US1346,SGS,San Diego,CA,US,A2LA,2028-05-28,no,2026-12-24
+US1146,TÜV SÜD,San Diego,CA,US,A2LA,2027-03-27,no,2026-12-24
+US1016,ATLAS Compliance & Engineering,San Jose,CA,US,A2LA,2027-11-03,no,2026-12-24
+US1020,Cisco Systems,San Jose,CA,US,A2LA,2028-10-31,yes,2026-12-24
+US1163,Element,San Jose,CA,US,A2LA,2028-02-11,no,2026-12-24
+US1195,RF Exposure Lab,San Marcos,CA,US,A2LA,2027-10-03,no,2026-12-24
+US1123,Eurofins,Santa Clara,CA,US,A2LA,2027-01-31,no,2026-12-24
+US5268,Oracle America,Santa Clara,CA,US,NVLAP,2027-12-31,yes,2026-12-24
+US1129,Bay Area Compliance Laboratories,Sunnyvale,CA,US,A2LA,2028-09-30,no,2026-12-24
+US5358,ITC Engineering Services,Sunol,CA,US,NVLAP,2027-03-31,no,2026-12-24
+US1160,Element,Longmont,CO,US,A2LA,2028-02-29,no,2026-12-24
+US1070,IIA Lab Services,Alachua,FL,US,A2LA,2027-12-19,no,2026-12-24
+US1233,TÜV SÜD,Alpharetta,GA,US,A2LA,2027-07-31,no,2026-12-24
+US5301,US Tech,Alpharetta,GA,US,NVLAP,2027-06-30,no,2026-12-24
+US1046,Intertek,Duluth,GA,US,A2LA,2028-01-25,no,2026-12-24
+US1126,SGS,Suwanee,GA,US,A2LA,2027-12-31,no,2026-12-24
+US1037,HP,Boise,ID,US,A2LA,2027-10-15,yes,2026-12-24
+US1083,Elite Electronic Engineering,Downers Grove,IL,US,A2LA,2027-06-30,no,2026-12-24
+US1291,UL,Northbrook,IL,US,A2LA,2028-03-28,no,2026-12-24
+US1391,Element,Rockford,IL,US,A2LA,2028-02-29,no,2026-12-24
+US1065,Radiometrics Midwest,Romeoville,IL,US,A2LA,2028-02-29,no,2026-12-24
+US1859,D.L.S. Electronic Systems,Wheeling,IL,US,ANAB,2028-04-23,no,2026-12-24
+US5305,Rogers Labs,Lenexa,KS,US,NVLAP,2027-03-31,no,2026-12-24
+US1311,Garmin Compliance Lab,Olathe,KS,US,A2LA,2027-06-16,yes,2026-12-24
+US1112,Intertek,Lexington,KY,US,A2LA,2028-03-11,no,2026-12-24
+US1050,Lexmark International,Lexington,KY,US,A2LA,2027-11-10,yes,2026-12-24
+US1052,Eurofins,Baltimore,MD,US,A2LA,2027-01-31,no,2026-12-24
+US3274,RF Safety Laboratory,Catonsville,MD,US,ANAB,2027-09-24,no,2026-12-24
+US1113,Element,Columbia,MD,US,A2LA,2028-02-27,no,2026-12-24
+US3001,Washington Laboratories,Frederick,MD,US,ANAB,2028-05-01,no,2026-12-24
+US1366,Element,Boxborough,MA,US,A2LA,2027-11-11,no,2026-12-24
+US1045,Intertek,Boxborough,MA,US,A2LA,2028-06-30,no,2026-12-24
+US1388,TÜV Rheinland,Boxborough,MA,US,A2LA,2028-01-31,no,2026-12-24
+US1428,Bureau Veritas,Littleton,MA,US,A2LA,2027-07-31,no,2026-12-24
+US1465,Eurofins,Littleton,MA,US,A2LA,2028-06-30,no,2026-12-24
+US1421,Compliance Management Group,Marlboro,MA,US,A2LA,2027-05-31,no,2026-12-24
+US5335,Test Site Services,Milford,MA,US,NVLAP,2027-09-30,no,2026-12-24
+US1268,Amazon Robotics,North Reading,MA,US,A2LA,2027-06-30,yes,2026-12-24
+US1466,Apex Test Labs,Auburn Hills,MI,US,A2LA,2028-04-30,no,2026-12-24
+US1407,Intertek,Kentwood,MI,US,A2LA,2026-12-31,no,2026-12-24
+US5348,AHD,Sister Lakes,MI,US,NVLAP,2027-06-30,no,2026-12-24
+US5356,AHD,Williamston,MI,US,NVLAP,2027-06-30,no,2026-12-24
+US1295,Element,Brooklyn Park,MN,US,A2LA,2027-05-09,no,2026-12-24
+US1119,Intertek,Fridley,MN,US,A2LA,2028-02-27,no,2026-12-24
+US1316,International Certification Services,Glencoe,MN,US,A2LA,2027-09-26,no,2026-12-24
+US1148,TÜV SÜD,New Brighton,MN,US,A2LA,2027-08-11,no,2026-12-24
+US5353,IBM Rochester EMC Lab,Rochester,MN,US,NVLAP,2027-06-17,yes,2026-12-24
+US5320,3M,St. Paul,MN,US,NVLAP,2027-02-04,yes,2026-12-24
+US1060,Nebraska Center for Excellence in Electronics,Lincoln,NE,US,A2LA,2028-05-31,no,2026-12-24
+US2320,Retlif Testing Laboratories,Goffstown,NH,US,ANAB,2028-07-09,no,2026-12-24
+US1116,Core Compliance Testing Services,Hudson,NH,US,A2LA,2028-07-31,no,2026-12-24
+US3288,Advanced Compliance Laboratory,Hillsborough,NJ,US,ANAB,2027-12-09,no,2026-12-24
+US5059,Dayton T. Brown,Bohemia,NY,US,NVLAP,2027-12-31,no,2026-12-24
+US5344,Resideo,Melville,NY,US,NVLAP,2027-03-31,yes,2026-12-24
+US2322,Retlif Testing Laboratories,Ronkonkoma,NY,US,ANAB,2027-08-15,no,2026-12-24
+US1427,Intertek,Skaneateles Falls,NY,US,A2LA,2028-06-18,no,2026-12-24
+US3143,Keystone Compliance,Durham,NC,US,ANAB,2028-10-09,no,2026-12-24
+US1289,UL,Durham,NC,US,A2LA,2028-02-29,no,2026-12-24
+US5346,IBM RTP EMC Test Labs,Research Triangle Park,NC,US,NVLAP,2027-06-30,yes,2026-12-24
+US1462,Crown Equipment,Celina,OH,US,A2LA,2028-03-31,yes,2026-12-24
+US1456,QAI Laboratories,Middleburg Heights,OH,US,A2LA,2027-12-31,no,2026-12-24
+US1105,F2 Labs,Middlefield,OH,US,A2LA,2027-11-30,no,2026-12-24
+US1092,ElectroMagnetic Investigations,Hillsboro,OR,US,A2LA,2027-06-03,no,2026-12-24
+US1292,Element,Hillsboro,OR,US,A2LA,2027-04-23,no,2026-12-24
+US2321,Retlif Testing Laboratories,Harleysville,PA,US,ANAB,2028-08-14,no,2026-12-24
+US3142,Keystone Compliance,New Castle,PA,US,ANAB,2028-10-09,no,2026-12-24
+US1118,BEC,Pottstown,PA,US,A2LA,2027-08-31,no,2026-12-24
+US5323,Global Testing Lab (TN-Test),Knoxville,TN,US,NVLAP,2027-06-30,no,2026-12-24
+US5338,Electrolux Major Appliances NA,Springfield,TN,US,NVLAP,2027-06-30,yes,2026-12-24
+US1127,Eurofins,Austin,TX,US,A2LA,2027-03-31,no,2026-12-24
+US5324,Hewlett Packard Enterprise,Houston,TX,US,NVLAP,2027-09-30,yes,2026-12-24
+US1281,Element,Plano,TX,US,A2LA,2027-10-31,no,2026-12-24
+US1231,Intertek,Plano,TX,US,A2LA,2027-09-05,no,2026-12-24
+US3166,Nemko USA,Round Rock,TX,US,ANAB,2027-11-18,no,2026-12-24
+US5351,DNB Engineering,Coalville,UT,US,NVLAP,2027-02-09,no,2026-12-24
+US5037,Unified Compliance Laboratory,Draper,UT,US,NVLAP,2027-01-06,no,2026-12-24
+US1414,ADI Global Distribution,Lehi,UT,US,A2LA,2027-04-30,yes,2026-12-24
+US1087,Green Mountain Electromagnetics,Middlebury,VT,US,A2LA,2027-11-26,no,2026-12-24
+US3003,American Certification Body,Herndon,VA,US,ANAB,2027-06-20,no,2026-12-24
+US3002,Rhein Tech Laboratories,Herndon,VA,US,ANAB,2027-06-06,no,2026-12-24
+US1228,DEKRA Certification,Sterling,VA,US,A2LA,2028-09-30,no,2026-12-24
+US1296,Element,Bothell,WA,US,A2LA,2027-04-14,no,2026-12-24
+US1141,Microsoft EMC Laboratory,Redmond,WA,US,A2LA,2027-08-13,yes,2026-12-24
+US1156,Ezurio,Cedarburg,WI,US,A2LA,2027-03-31,yes,2026-12-24
+US1420,International Compliance Laboratories,Neenah,WI,US,A2LA,2028-04-30,no,2026-12-24

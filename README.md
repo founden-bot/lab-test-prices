@@ -1,13 +1,14 @@
-# What laboratories charge for a test: 535 printed prices of 151 labs
+# What laboratories charge for a test: 571 printed prices of 161 labs
 
-Most laboratories quote on request. Some print their prices, each on its own page and in its own words. This dataset puts them side by side: tests of food, supplements, cosmetics, toys, medical devices, drug candidates, metals and other materials, water, soil and buildings.
+Most laboratories quote on request. Some print their prices, each on its own page and in its own words. This dataset puts them side by side: tests of food, supplements, cosmetics, toys, medical devices, drug candidates, metals and other materials, electronics, water, soil and buildings, and the yearly checks of a lab's own pipettes, balances and hoods.
 
-**Prices read: 2026-12-24** · 535 prices · 151 laboratories · 15 countries
+**Prices read: 2026-12-24** · 571 prices · 161 laboratories · 16 countries
 
 | File | What it holds |
 |---|---|
 | [`data/prices.csv`](data/prices.csv) / [`json`](data/prices.json) | One row per price: field, test, lab, city, country, the lab's own name for the service, what it covers, price, currency, unit, who gets it, whether it counts in the range, method, turnaround, what comes on top, and a link to the lab's own page |
 | [`data/tests.csv`](data/tests.csv) / [`json`](data/tests.json) | One row per test: how many labs, and the lowest and highest price in the US, the euro countries and the UK, with the middle where five labs or more print one |
+| [`data/fcc-labs.csv`](data/fcc-labs.csv) / [`json`](data/fcc-labs.json) | The 106 labs in the US whose tests of electronics the FCC accepts, with city, state, who accredits them and until when, from the FCC's own register. [By state, on one page](https://labweave.co/labs/testing/fcc-labs) |
 
 ## Every test
 
@@ -19,16 +20,16 @@ The middle price is bold, with the range behind it. Where fewer than five labs p
 | [Microbial panel for food and supplements](https://labweave.co/labs/testing/food-microbial-panel) | 11 | $65 to $110 | €170 to €190 | £42.74 |
 | [Salmonella and Listeria tests](https://labweave.co/labs/testing/food-pathogens) | 10 | **$50** ($27 to $70.94) | €15.96 to €24.20 | £19.86 |
 | [Nutrition label analysis](https://labweave.co/labs/testing/nutrition-label) | 8 | $170 to $1,100 | €380 |  |
-| [Potency test for vitamins and active ingredients](https://labweave.co/labs/testing/vitamin-potency) | 3 | $130 to $198 | €100 |  |
-| [Pesticide residue test](https://labweave.co/labs/testing/pesticide-residues) | 6 | $120 to $375 | €250 |  |
+| [Potency test for vitamins and active ingredients](https://labweave.co/labs/testing/vitamin-potency) | 3 | $130 to $198 | €100 to €180 |  |
+| [Pesticide residue test](https://labweave.co/labs/testing/pesticide-residues) | 6 | $120 to $400 | €250 |  |
 | [Food allergen and gluten test](https://labweave.co/labs/testing/food-allergens) | 4 | $80 to $90 | €90 |  |
-| [Shelf life study](https://labweave.co/labs/testing/shelf-life-study) | 3 | $400 to $600 | €500 |  |
+| [Shelf life study](https://labweave.co/labs/testing/shelf-life-study) | 3 | $400 to $900 | €500 to €4,000 |  |
 | [Mycotoxin test](https://labweave.co/labs/testing/mycotoxins) | 5 | $15.50 to $50 | €95 |  |
 | [Preservative challenge test](https://labweave.co/labs/testing/preservative-challenge) | 6 | $561 to $1,600 | €200 to €784 |  |
 | [Microbial limits test for cosmetics](https://labweave.co/labs/testing/cosmetic-microbial) | 6 | $41 to $700 | €30 to €105 |  |
-| [Cosmetic product safety report (CPSR)](https://labweave.co/labs/testing/cosmetic-safety-report) | 3 |  | €150 | £220 |
+| [Cosmetic product safety report (CPSR)](https://labweave.co/labs/testing/cosmetic-safety-report) | 3 |  | €150 to €400 | £220 |
 | [Toy and children's product test](https://labweave.co/labs/testing/toy-and-childrens-product) | 3 |  | €650 |  |
-| [RoHS and REACH test](https://labweave.co/labs/testing/rohs-reach) | 3 |  |  | £49 |
+| [RoHS and REACH test](https://labweave.co/labs/testing/rohs-reach) | 3 |  |  | £49 to £65 |
 | [Endotoxin test (LAL)](https://labweave.co/labs/testing/endotoxin) | 8 | **$175** ($135 to $350) | €395 |  |
 | [Sterility test (USP <71>)](https://labweave.co/labs/testing/sterility) | 6 | **$199** ($120 to $300) | €799 |  |
 | [Bioburden test (ISO 11737-1)](https://labweave.co/labs/testing/bioburden) | 4 | $160 to $300 | €990 |  |
@@ -48,9 +49,9 @@ The middle price is bold, with the range behind it. Where fewer than five labs p
 | [Legionella test](https://labweave.co/labs/testing/legionella) | 7 | $130 to $197 | €11.50 | £82.68 |
 | [Soil test for farms and gardens](https://labweave.co/labs/testing/soil-nutrients) | 8 | **$15** ($8 to $30) | €12.10 | £43 |
 | [Heavy metals in soil test](https://labweave.co/labs/testing/soil-heavy-metals) | 11 | **$67.50** ($21 to $210) |  | £39 to £89.17 |
-| [PFAS soil test](https://labweave.co/labs/testing/pfas-soil) | 3 | $550 to $606.34 | €260 |  |
+| [PFAS soil test](https://labweave.co/labs/testing/pfas-soil) | 3 | $550 to $606.34 | €260 to €330 |  |
 | [Asbestos test](https://labweave.co/labs/testing/asbestos) | 6 | $48 | €49.34 to €145 | £30 to £49.95 |
-| [Mold test](https://labweave.co/labs/testing/mold) | 5 | $42 | €50 |  |
+| [Mold test](https://labweave.co/labs/testing/mold) | 5 | $42 to $62 | €50 |  |
 | [Wastewater test](https://labweave.co/labs/testing/wastewater) | 12 | **$25** ($16.79 to $48) | €18.50 | £4.50 |
 | [Tensile test](https://labweave.co/labs/testing/tensile-test) | 13 | **$103.72** ($50 to $500) | **€93** (€35 to €210) |  |
 | [Compression and bending test](https://labweave.co/labs/testing/compression-flexural) | 6 | $50 to $187 | €30.30 to €210 |  |
@@ -67,6 +68,12 @@ The middle price is bold, with the range behind it. Where fewer than five labs p
 | [Surface area and pores (BET)](https://labweave.co/labs/testing/bet-surface-area) | 8 | **$335** ($135 to $476.13) | €40 to €119 |  |
 | [Particle size test](https://labweave.co/labs/testing/particle-size) | 9 | **$188** ($108 to $500) | €20 |  |
 | [Molecular weight of a plastic (GPC)](https://labweave.co/labs/testing/gpc-molecular-weight) | 6 | $140 to $400 | €669 |  |
+| [EMC test (FCC Part 15, CE)](https://labweave.co/labs/testing/emc-test) | 6 | $1,500 to $5,000 |  | £2,800 |
+| [FCC ID and radio certification](https://labweave.co/labs/testing/radio-certification) | 3 | $7,900 to $12,000 |  | £5,000 |
+| [Electrical safety test (UL, ETL, CE)](https://labweave.co/labs/testing/electrical-safety-test) | 1 |  |  | £238 |
+| [Pipette calibration](https://labweave.co/labs/testing/pipette-calibration) | 3 | $22 to $25 | €58 |  |
+| [Balance calibration](https://labweave.co/labs/testing/balance-calibration) | 1 | $200 |  |  |
+| [Fume hood certification](https://labweave.co/labs/testing/fume-hood-certification) | 1 | $225 |  |  |
 
 ## How it was made
 
