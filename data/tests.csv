@@ -1,0 +1,39 @@
+field,test,labs,us_labs,usd_lowest,usd_middle,usd_highest,euro_labs,eur_lowest,eur_middle,eur_highest,uk_labs,gbp_lowest,gbp_middle,gbp_highest,labweave_page
+Food and supplements,Heavy metals in food and supplements,6,3,90,,160,1,90,,90,0,,,,https://labweave.co/labs/testing/food-heavy-metals
+Food and supplements,Microbial panel for food and supplements,11,2,65,,110,2,170,,190,1,42.74,,42.74,https://labweave.co/labs/testing/food-microbial-panel
+Food and supplements,Salmonella and Listeria tests,10,5,27,50,70.94,4,15.96,,24.2,1,19.86,,19.86,https://labweave.co/labs/testing/food-pathogens
+Food and supplements,Nutrition label analysis,8,2,170,,1100,1,380,,380,0,,,,https://labweave.co/labs/testing/nutrition-label
+Food and supplements,Potency test for vitamins and active ingredients,3,2,130,,198,1,100,,100,0,,,,https://labweave.co/labs/testing/vitamin-potency
+Food and supplements,Pesticide residue test,6,4,120,,375,1,250,,250,0,,,,https://labweave.co/labs/testing/pesticide-residues
+Food and supplements,Food allergen and gluten test,4,2,80,,90,1,90,,90,0,,,,https://labweave.co/labs/testing/food-allergens
+Food and supplements,Shelf life study,3,2,400,,600,1,500,,500,0,,,,https://labweave.co/labs/testing/shelf-life-study
+Food and supplements,Mycotoxin test,5,3,15.5,,50,1,95,,95,0,,,,https://labweave.co/labs/testing/mycotoxins
+Cosmetics and consumer products,Preservative challenge test,6,2,561,,1600,3,200,,784,0,,,,https://labweave.co/labs/testing/preservative-challenge
+Cosmetics and consumer products,Microbial limits test for cosmetics,6,2,41,,700,3,30,,105,0,,,,https://labweave.co/labs/testing/cosmetic-microbial
+Cosmetics and consumer products,Cosmetic product safety report (CPSR),3,0,,,,1,150,,150,1,220,,220,https://labweave.co/labs/testing/cosmetic-safety-report
+Cosmetics and consumer products,Toy and children's product test,3,0,,,,1,650,,650,0,,,,https://labweave.co/labs/testing/toy-and-childrens-product
+Cosmetics and consumer products,RoHS and REACH test,3,0,,,,0,,,,1,49,,49,https://labweave.co/labs/testing/rohs-reach
+Medical devices and drugs,Endotoxin test (LAL),8,7,135,175,350,1,395,,395,0,,,,https://labweave.co/labs/testing/endotoxin
+Medical devices and drugs,Sterility test (USP <71>),6,5,120,199,300,1,799,,799,0,,,,https://labweave.co/labs/testing/sterility
+Medical devices and drugs,Bioburden test (ISO 11737-1),4,3,160,,300,1,990,,990,0,,,,https://labweave.co/labs/testing/bioburden
+Medical devices and drugs,Elemental impurities test (USP <232>),5,4,120,,275,1,656,,656,0,,,,https://labweave.co/labs/testing/elemental-impurities
+Medical devices and drugs,Mycoplasma test,4,3,34,,70,1,70.29,,70.29,0,,,,https://labweave.co/labs/testing/mycoplasma
+Drug candidates,ADME panel,1,1,199,,199,0,,,,0,,,,https://labweave.co/labs/testing/adme-panel
+Drug candidates,Solubility test for a compound,3,2,100,,120,1,220.35,,220.35,0,,,,https://labweave.co/labs/testing/solubility
+Drug candidates,Microsomal stability test,3,2,120,,1425,1,279.74,,279.74,0,,,,https://labweave.co/labs/testing/metabolic-stability
+Drug candidates,Permeability test (Caco-2 or PAMPA),1,0,,,,0,,,,0,,,,https://labweave.co/labs/testing/permeability
+Drug candidates,hERG test,1,0,,,,1,376.99,,376.99,0,,,,https://labweave.co/labs/testing/herg
+Drug candidates,Method to measure a new drug in blood,6,4,3000,,15000,0,,,,0,,,,https://labweave.co/labs/testing/pk-method
+Drug candidates,Drug level in blood or plasma (LC-MS/MS),10,9,30,60,155,1,102.64,,102.64,0,,,,https://labweave.co/labs/testing/drug-in-blood
+Drug candidates,PK study in mice or rats,2,1,257,,257,0,,,,0,,,,https://labweave.co/labs/testing/pk-study
+"Water, soil and buildings",PFAS water test,8,6,295,361.5,549,1,175,,175,0,,,,https://labweave.co/labs/testing/pfas-water
+"Water, soil and buildings",Well water test,7,4,70,,146,0,,,,1,69.9,,69.9,https://labweave.co/labs/testing/well-water-panel
+"Water, soil and buildings",Lead in water test,10,7,20,35,59,1,55,,55,1,30,,30,https://labweave.co/labs/testing/lead-water
+"Water, soil and buildings","Bacteria test for water (coliform, E. coli)",16,11,14,33,45,1,9.5,,9.5,1,82.68,,82.68,https://labweave.co/labs/testing/coliform-water
+"Water, soil and buildings",Legionella test,7,3,130,,197,1,11.5,,11.5,2,82.68,,82.68,https://labweave.co/labs/testing/legionella
+"Water, soil and buildings",Soil test for farms and gardens,8,6,8,15,30,1,12.1,,12.1,1,43,,43,https://labweave.co/labs/testing/soil-nutrients
+"Water, soil and buildings",Heavy metals in soil test,11,8,21,67.5,210,0,,,,2,39,,89.17,https://labweave.co/labs/testing/soil-heavy-metals
+"Water, soil and buildings",PFAS soil test,3,2,550,,606.34,1,260,,260,0,,,,https://labweave.co/labs/testing/pfas-soil
+"Water, soil and buildings",Asbestos test,6,1,48,,48,3,49.34,,145,2,30,,49.95,https://labweave.co/labs/testing/asbestos
+"Water, soil and buildings",Mold test,5,1,42,,42,1,50,,50,0,,,,https://labweave.co/labs/testing/mold
+"Water, soil and buildings",Wastewater test,12,9,16.79,25,48,1,18.5,,18.5,1,4.5,,4.5,https://labweave.co/labs/testing/wastewater
