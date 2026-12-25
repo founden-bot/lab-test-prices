@@ -96,3 +96,10 @@ A price that looks wrong is worth an issue here.
 Labweave. *What laboratories charge for a test: printed prices* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25586931](https://doi.org/10.5281/zenodo.25586931)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the laboratories in it.
+
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
