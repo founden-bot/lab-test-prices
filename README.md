@@ -111,3 +111,10 @@ Turn an AI prediction or computational biology finding into an ordered wet-lab v
 - Interactive web planner (free, no account): https://labweave.co/labs/plan
 - Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
 - Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
+
+
+## Q1 2027 Commercial CRO Directory (306 US & European Labs)
+
+- Compare all 306 verified commercial CROs (published pricing indications, turnaround, GLP/GMP/ISO standards, accepted samples, and mutual-consent quote matching): https://labweave.co/labs/commercial?utm_source=github
+- Open CSV & JSON dataset (CC BY 4.0, Zenodo v2): https://doi.org/10.5281/zenodo.25668798
+- Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github
