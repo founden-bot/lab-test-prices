@@ -103,3 +103,11 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 - [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
 - [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
 - [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
+
+## AI Experiment Validation Planner & Python/R CLI
+
+Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
+
+- Interactive web planner (free, no account): https://labweave.co/labs/plan
+- Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
+- Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
