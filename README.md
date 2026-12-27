@@ -1,8 +1,8 @@
-# What laboratories charge for a test: 571 printed prices of 161 labs
+# What laboratories charge for a test: 624 printed prices of 175 labs
 
 Most laboratories quote on request. Some print their prices, each on its own page and in its own words. This dataset puts them side by side: tests of food, supplements, cosmetics, toys, medical devices, drug candidates, metals and other materials, electronics, water, soil and buildings, and the yearly checks of a lab's own pipettes, balances and hoods.
 
-**Prices read: 2026-12-24** · 571 prices · 161 laboratories · 16 countries
+**Prices read: 2026-12-27** · 624 prices · 175 laboratories · 16 countries
 
 | File | What it holds |
 |---|---|
@@ -19,11 +19,14 @@ The middle price is bold, with the range behind it. Where fewer than five labs p
 | [Heavy metals in food and supplements](https://labweave.co/labs/testing/food-heavy-metals) | 6 | $90 to $160 | €90 |  |
 | [Microbial panel for food and supplements](https://labweave.co/labs/testing/food-microbial-panel) | 11 | $65 to $110 | €170 to €190 | £42.74 |
 | [Salmonella and Listeria tests](https://labweave.co/labs/testing/food-pathogens) | 10 | **$50** ($27 to $70.94) | €15.96 to €24.20 | £19.86 |
-| [Nutrition label analysis](https://labweave.co/labs/testing/nutrition-label) | 8 | $170 to $1,100 | €380 |  |
+| [Nutrition label analysis](https://labweave.co/labs/testing/nutrition-label) | 12 | $170 to $1,100 | €380 |  |
 | [Potency test for vitamins and active ingredients](https://labweave.co/labs/testing/vitamin-potency) | 3 | $130 to $198 | €100 to €180 |  |
 | [Pesticide residue test](https://labweave.co/labs/testing/pesticide-residues) | 6 | $120 to $400 | €250 |  |
-| [Food allergen and gluten test](https://labweave.co/labs/testing/food-allergens) | 4 | $80 to $90 | €90 |  |
-| [Shelf life study](https://labweave.co/labs/testing/shelf-life-study) | 3 | $400 to $900 | €500 to €4,000 |  |
+| [Food allergen and gluten test](https://labweave.co/labs/testing/food-allergens) | 5 | $80 to $90 | €90 |  |
+| [Shelf life study](https://labweave.co/labs/testing/shelf-life-study) | 3 | $600 to $4,000 | €500 to €4,000 |  |
+| [Process authority letter](https://labweave.co/labs/testing/process-authority) | 13 | **$150** ($75 to $300) |  |  |
+| [Pet food guaranteed analysis](https://labweave.co/labs/testing/pet-food-analysis) | 9 | **$50** ($16 to $170) | €99 |  |
+| [Water activity and pH test](https://labweave.co/labs/testing/water-activity) | 10 | **$30** ($10 to $100) |  |  |
 | [Mycotoxin test](https://labweave.co/labs/testing/mycotoxins) | 5 | $15.50 to $50 | €95 |  |
 | [Preservative challenge test](https://labweave.co/labs/testing/preservative-challenge) | 6 | $561 to $1,600 | €200 to €784 |  |
 | [Microbial limits test for cosmetics](https://labweave.co/labs/testing/cosmetic-microbial) | 6 | $41 to $700 | €30 to €105 |  |
@@ -36,11 +39,13 @@ The middle price is bold, with the range behind it. Where fewer than five labs p
 | [Elemental impurities test (USP <232>)](https://labweave.co/labs/testing/elemental-impurities) | 5 | $120 to $275 | €656 |  |
 | [Mycoplasma test](https://labweave.co/labs/testing/mycoplasma) | 4 | $34 to $70 | €70.29 |  |
 | [ADME panel](https://labweave.co/labs/testing/adme-panel) | 1 | $199 |  |  |
-| [Solubility test for a compound](https://labweave.co/labs/testing/solubility) | 3 | $100 to $120 | €220.35 |  |
-| [Microsomal stability test](https://labweave.co/labs/testing/metabolic-stability) | 3 | $120 to $1,425 | €279.74 |  |
+| [Solubility test for a compound](https://labweave.co/labs/testing/solubility) | 4 | $100 to $120 | €210 to €220.35 |  |
+| [Microsomal stability test](https://labweave.co/labs/testing/metabolic-stability) | 4 | $120 to $1,425 | €279.74 to €2,400 |  |
+| [Permeability test (Caco-2 or PAMPA)](https://labweave.co/labs/testing/permeability) | 2 |  | €3,700 |  |
+| [CYP inhibition test](https://labweave.co/labs/testing/cyp-inhibition) | 1 |  | €800 |  |
 | [hERG test](https://labweave.co/labs/testing/herg) | 1 |  | €376.99 |  |
-| [Method to measure a new drug in blood](https://labweave.co/labs/testing/pk-method) | 6 | $3,000 to $15,000 |  |  |
-| [Drug level in blood or plasma (LC-MS/MS)](https://labweave.co/labs/testing/drug-in-blood) | 10 | **$60** ($30 to $155) | €102.64 |  |
+| [Method to measure a new drug in blood](https://labweave.co/labs/testing/pk-method) | 7 | $3,000 to $15,000 | €2,600 |  |
+| [Drug level in blood or plasma (LC-MS/MS)](https://labweave.co/labs/testing/drug-in-blood) | 11 | **$60** ($30 to $155) | €50 to €102.64 |  |
 | [PK study in mice or rats](https://labweave.co/labs/testing/pk-study) | 2 | $257 |  |  |
 | [PFAS water test](https://labweave.co/labs/testing/pfas-water) | 8 | **$361.50** ($295 to $549) | €175 |  |
 | [Well water test](https://labweave.co/labs/testing/well-water-panel) | 7 | $70 to $146 |  | £69.90 |
@@ -96,25 +101,3 @@ A price that looks wrong is worth an issue here.
 Labweave. *What laboratories charge for a test: printed prices* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25586931](https://doi.org/10.5281/zenodo.25586931)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the laboratories in it.
-
-## Related Labweave open data and registries
-
-- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
-- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
-- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
-- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
-
-## AI Experiment Validation Planner & Python/R CLI
-
-Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
-
-- Interactive web planner (free, no account): https://labweave.co/labs/plan
-- Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
-- Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
-
-
-## Q1 2027 Commercial CRO Directory (306 US & European Labs)
-
-- Compare all 306 verified commercial CROs (published pricing indications, turnaround, GLP/GMP/ISO standards, accepted samples, and mutual-consent quote matching): https://labweave.co/labs/commercial?utm_source=github
-- Open CSV & JSON dataset (CC BY 4.0, Zenodo v2): https://doi.org/10.5281/zenodo.25668798
-- Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github

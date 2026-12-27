@@ -2,11 +2,14 @@ field,test,labs,us_labs,usd_lowest,usd_middle,usd_highest,euro_labs,eur_lowest,e
 Food and supplements,Heavy metals in food and supplements,6,3,90,,160,1,90,,90,0,,,,https://labweave.co/labs/testing/food-heavy-metals
 Food and supplements,Microbial panel for food and supplements,11,2,65,,110,2,170,,190,1,42.74,,42.74,https://labweave.co/labs/testing/food-microbial-panel
 Food and supplements,Salmonella and Listeria tests,10,5,27,50,70.94,4,15.96,,24.2,1,19.86,,19.86,https://labweave.co/labs/testing/food-pathogens
-Food and supplements,Nutrition label analysis,8,2,170,,1100,1,380,,380,0,,,,https://labweave.co/labs/testing/nutrition-label
+Food and supplements,Nutrition label analysis,12,2,170,,1100,1,380,,380,0,,,,https://labweave.co/labs/testing/nutrition-label
 Food and supplements,Potency test for vitamins and active ingredients,3,2,130,,198,1,100,,180,0,,,,https://labweave.co/labs/testing/vitamin-potency
 Food and supplements,Pesticide residue test,6,4,120,,400,1,250,,250,0,,,,https://labweave.co/labs/testing/pesticide-residues
-Food and supplements,Food allergen and gluten test,4,2,80,,90,1,90,,90,0,,,,https://labweave.co/labs/testing/food-allergens
-Food and supplements,Shelf life study,3,2,400,,900,1,500,,4000,0,,,,https://labweave.co/labs/testing/shelf-life-study
+Food and supplements,Food allergen and gluten test,5,3,80,,90,1,90,,90,0,,,,https://labweave.co/labs/testing/food-allergens
+Food and supplements,Shelf life study,3,2,600,,4000,1,500,,4000,0,,,,https://labweave.co/labs/testing/shelf-life-study
+Food and supplements,Process authority letter,13,13,75,150,300,0,,,,0,,,,https://labweave.co/labs/testing/process-authority
+Food and supplements,Pet food guaranteed analysis,9,8,16,50,170,1,99,,99,0,,,,https://labweave.co/labs/testing/pet-food-analysis
+Food and supplements,Water activity and pH test,10,9,10,30,100,0,,,,0,,,,https://labweave.co/labs/testing/water-activity
 Food and supplements,Mycotoxin test,5,3,15.5,,50,1,95,,95,0,,,,https://labweave.co/labs/testing/mycotoxins
 Cosmetics and consumer products,Preservative challenge test,6,2,561,,1600,3,200,,784,0,,,,https://labweave.co/labs/testing/preservative-challenge
 Cosmetics and consumer products,Microbial limits test for cosmetics,6,2,41,,700,3,30,,105,0,,,,https://labweave.co/labs/testing/cosmetic-microbial
@@ -19,12 +22,13 @@ Medical devices and drugs,Bioburden test (ISO 11737-1),4,3,160,,300,1,990,,990,0
 Medical devices and drugs,Elemental impurities test (USP <232>),5,4,120,,275,1,656,,656,0,,,,https://labweave.co/labs/testing/elemental-impurities
 Medical devices and drugs,Mycoplasma test,4,3,34,,70,1,70.29,,70.29,0,,,,https://labweave.co/labs/testing/mycoplasma
 Drug candidates,ADME panel,1,1,199,,199,0,,,,0,,,,https://labweave.co/labs/testing/adme-panel
-Drug candidates,Solubility test for a compound,3,2,100,,120,1,220.35,,220.35,0,,,,https://labweave.co/labs/testing/solubility
-Drug candidates,Microsomal stability test,3,2,120,,1425,1,279.74,,279.74,0,,,,https://labweave.co/labs/testing/metabolic-stability
-Drug candidates,Permeability test (Caco-2 or PAMPA),1,0,,,,0,,,,0,,,,https://labweave.co/labs/testing/permeability
+Drug candidates,Solubility test for a compound,4,2,100,,120,2,210,,220.35,0,,,,https://labweave.co/labs/testing/solubility
+Drug candidates,Microsomal stability test,4,2,120,,1425,2,279.74,,2400,0,,,,https://labweave.co/labs/testing/metabolic-stability
+Drug candidates,Permeability test (Caco-2 or PAMPA),2,0,,,,1,3700,,3700,0,,,,https://labweave.co/labs/testing/permeability
+Drug candidates,CYP inhibition test,1,0,,,,1,800,,800,0,,,,https://labweave.co/labs/testing/cyp-inhibition
 Drug candidates,hERG test,1,0,,,,1,376.99,,376.99,0,,,,https://labweave.co/labs/testing/herg
-Drug candidates,Method to measure a new drug in blood,6,4,3000,,15000,0,,,,0,,,,https://labweave.co/labs/testing/pk-method
-Drug candidates,Drug level in blood or plasma (LC-MS/MS),10,9,30,60,155,1,102.64,,102.64,0,,,,https://labweave.co/labs/testing/drug-in-blood
+Drug candidates,Method to measure a new drug in blood,7,4,3000,,15000,1,2600,,2600,0,,,,https://labweave.co/labs/testing/pk-method
+Drug candidates,Drug level in blood or plasma (LC-MS/MS),11,9,30,60,155,2,50,,102.64,0,,,,https://labweave.co/labs/testing/drug-in-blood
 Drug candidates,PK study in mice or rats,2,1,257,,257,0,,,,0,,,,https://labweave.co/labs/testing/pk-study
 "Water, soil and buildings",PFAS water test,8,6,295,361.5,549,1,175,,175,0,,,,https://labweave.co/labs/testing/pfas-water
 "Water, soil and buildings",Well water test,7,4,70,,146,0,,,,1,69.9,,69.9,https://labweave.co/labs/testing/well-water-panel
