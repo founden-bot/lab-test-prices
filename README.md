@@ -101,3 +101,12 @@ A price that looks wrong is worth an issue here.
 Labweave. *What laboratories charge for a test: printed prices* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25586931](https://doi.org/10.5281/zenodo.25586931)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the laboratories in it.
+
+
+## Commercial materials analysis and characterization labs (Q1 2027)
+
+Compare 46 US and European commercial laboratories across 11 materials testing modalities (SEM/TEM, XRD, XPS, NMR, DSC/TGA, ICP-MS/CHN, E&L, polymer, metallurgical, failure analysis, and stable isotopes) using our companion CC BY 4.0 dataset and offline Excel quote comparison workbook:
+
+- GitHub repository & Excel workbook: https://github.com/founden-bot/materials-analysis-labs
+- Zenodo permanent DOI: https://doi.org/10.5281/zenodo.25740388
+- Live Labweave comparison & quote requests: https://labweave.co/labs/commercial/materials-testing?utm_source=github&utm_medium=dataset&utm_campaign=materials_q1_2027
