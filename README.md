@@ -110,3 +110,9 @@ Compare 46 US and European commercial laboratories across 11 materials testing m
 - GitHub repository & Excel workbook: https://github.com/founden-bot/materials-analysis-labs
 - Zenodo permanent DOI: https://doi.org/10.5281/zenodo.25740388
 - Live Labweave comparison & quote requests: https://labweave.co/labs/commercial/materials-testing?utm_source=github&utm_medium=dataset&utm_campaign=materials_q1_2027
+
+## Companion 2027 US Home & Environmental Testing Open Data
+
+- **US Certified Well-Water Labs (49 States, 1,475 Commercial Labs, Zenodo DOI `10.5281/zenodo.25785522`):** https://github.com/founden-bot/us-well-water-testing-labs | [Searchable Directory](https://labweave.co/labs/well-water?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027)
+- **2027 US Home Environmental Testing Open Data (Radon 51 states + 79 counties, Soil 32 states, ERMI/HERTSMI-2 mold DNA, Zenodo DOI `10.5281/zenodo.25801376`):** https://github.com/founden-bot/us-home-environmental-testing-data
+- **Interactive Tools:** [Free Radon Kits by State](https://labweave.co/labs/radon?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027) | [Free ERMI & HERTSMI-2 Calculator](https://labweave.co/labs/testing/ermi-calculator?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027) | [University Soil Lab Fees](https://labweave.co/blog/soil-test-cost?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027) | [RO Rejection % Calculator](https://labweave.co/labs/ro-rejection-calculator?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027)
