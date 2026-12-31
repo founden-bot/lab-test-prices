@@ -1,5 +1,7 @@
 # What laboratories charge for a test: 624 printed prices of 175 labs
 
+> **New (Jan 2027): External University Core vs. Commercial CRO Comparator (966 US & EU Facilities, 44 Assays).** Filter by Accepts companies, University cores vs. CROs, lowest price, and turnaround at [labweave.co/labs/compare](https://labweave.co/labs/compare?utm_source=github&utm_medium=readme&utm_campaign=core_cro_shortlist_jan2027), or grab the free 3-facility Core+CRO Excel RFQ sample (optional $29 full 44-assay workbook) at [labweave.co/labs/compare/shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=core_cro_shortlist_jan2027).
+
 Most laboratories quote on request. Some print their prices, each on its own page and in its own words. This dataset puts them side by side: tests of food, supplements, cosmetics, toys, medical devices, drug candidates, metals and other materials, electronics, water, soil and buildings, and the yearly checks of a lab's own pipettes, balances and hoods.
 
 **Prices read: 2026-12-27** · 624 prices · 175 laboratories · 16 countries
