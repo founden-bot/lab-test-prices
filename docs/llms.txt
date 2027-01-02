@@ -1,0 +1,7 @@
+# Commercial Lab Testing & Environmental / Analytical Assay Prices (2027) (Labweave, CC BY 4.0)
+> Open CC BY 4.0 benchmark of published commercial testing laboratory prices across environmental, water, soil, food, and analytical chemistry panels.
+
+- Compare Commercial Testing Labs: https://labweave.co/labs/testing
+- Verified 966-Facility Excel Shortlist: https://labweave.co/labs/compare/shortlist
+- Interactive Google Colab Notebook: https://colab.research.google.com/github/founden-bot/biotech-lab-rates-2027/blob/main/notebooks/Q1_2027_Biotech_Lab_Rates_Benchmark.ipynb
+- Keyless Remote MCP Server: https://labweave.co/api/mcp (docs: https://labweave.co/assistants)
